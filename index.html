@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Modern personal portfolio website for a BSIT student passionate about web development and software engineering." />
+    <title> | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loader" aria-hidden="true">
+      <div class="loader-ring"></div>
+    </div>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="nav-bar">
+      <a href="#home" class="logo" aria-label="Go to home section">Portfolio<span>.</span></a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary navigation"></nav>
+    </header>
+
+    <main id="main-content">
+      <section id="home" class="hero section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">3rd Year BSIT Student</p>
+          <h1>
+            Hello, I’m <span class="highlight">Jhon Niño Cañalita</span>
+          </h1>
+          <p class="typing-line">
+            <span id="typing-text"></span>
+            <span class="cursor">|</span>
+          </p>
+          <p class="intro">
+            I craft elegant digital experiences with a strong foundation in web development,
+            software engineering, and modern technology.
+          </p>
+
+          <div class="cta-group">
+            <a href="#" class="btn btn-primary" id="downloadResume">Download Resume</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+
+          <div class="social-row" id="headerSocialLinks" aria-label="Social links"></div>
+        </div>
+
+        <div class="profile-card">
+    <div class="avatar">
+        <img src="images/Ppni.jpg" alt="Jhon Niño Cañalita">
+    </div>
+</div>
+      </section>
+
+      <section id="about" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2>Passionate about technology and meaningful design</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Who I am</h3>
+            <p>
+              I’m an aspiring web developer and software engineer who enjoys turning ideas into
+              polished digital products. My work blends creativity, problem-solving, and a strong
+              technical foundation.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <h3>Education</h3>
+            <p>
+              Currently pursuing a Bachelor of Science in Information Technology and exploring
+              modern web technologies, UI/UX principles, and software architecture.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <h3>Goals</h3>
+            <p>
+              I aim to build impactful applications, contribute to open-source projects, and keep
+              learning every day through real-world experience.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span>2023</span>
+            <h3>Started web development journey</h3>
+            <p>Learned HTML, CSS, and JavaScript fundamentals.</p>
+          </div>
+          <div class="timeline-item">
+            <span>2024</span>
+            <h3>Explored UI/UX and design systems</h3>
+            <p>Focused on user-centered interfaces and accessible design.</p>
+          </div>
+          <div class="timeline-item">
+            <span>2026</span>
+            <h3>Building practical projects</h3>
+            <p>Developing websites and apps that solve real problems.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Core competencies and tools</h2>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </section>
+
+      <section id="projects" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Featured work and experiments</h2>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </section>
+
+      <section id="hobbies" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Hobbies</p>
+          <h2>Outside the screen, I stay curious</h2>
+        </div>
+        <div class="hobbies-grid" id="hobbiesGrid"></div>
+      </section>
+
+      <section id="contact" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s create something outstanding</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Get in touch</h3>
+            <ul class="contact-list">
+              <li><strong>Email:</strong> jhonninofcanalita01@gmail.com</li>
+              <li><strong>Phone:</strong> 09945387422</li>
+              <li><strong>Location:</strong> Tajao, Pinamungajan Cebu</li>
+              <li><strong>LinkedIn:</strong> jhonninofcanalita01@gmail.com</li>
+              <li><strong>GitHub:</strong> jhonninofcanalita01@gmail.com</li>
+            </ul>
+            <div class="social-row" id="footerSocialLinks" aria-label="Social links"></div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Subject
+              <input type="text" name="subject" placeholder="Project idea" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="5" placeholder="Tell me about your idea" required></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+    <footer class="footer">
+      <p>© 2026 Jhon Niño Cañalita. All rights reserved.</p>
+      <p>Designed and developed with care.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
